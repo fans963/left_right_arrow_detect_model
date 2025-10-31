@@ -1,0 +1,37 @@
+[project]
+name = "spark-cup-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "labelme>=5.9.1",
+    "nncase>=2.10.0",
+    "nncase-kpu>=2.10.0",
+    "onnx<1.15",
+    "onnxsim>=0.4.36",
+    "onnxslim>=0.1.72",
+    "torch>=2.9.0",
+    "torchvision>=0.24.0",
+    "ultralytics>=8.3.223",
+]
+
+[tool.setuptools]
+packages = ["scripts"]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux'" },
+]
+torchvision = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux'" },
+]
+
+[[tool.uv.index]]
+url="https://mirrors.ustc.edu.cn/pypi/simple"
+default=true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

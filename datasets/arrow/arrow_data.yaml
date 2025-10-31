@@ -1,0 +1,8 @@
+path: /home/fan/workspace/python/spark_cup_model/datasets/arrow
+
+train: /home/fan/workspace/python/spark_cup_model/datasets/arrow/images/train 
+val: /home/fan/workspace/python/spark_cup_model/datasets/arrow/images/val  
+
+nc: 2
+
+names: ['left_arrow', 'right_arrow']
